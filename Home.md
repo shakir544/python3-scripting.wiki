@@ -1,7 +1,5 @@
 Welcome to the python3-scripting wiki!
 
-Welcome to the python3-scripting wiki!
-
 History  
 
 ### Features  
