@@ -21,8 +21,7 @@ History
 | Used across a variety of disciplines   |Datascience,Devops, Web Development |
 | Run on major operating systems  ||
 
-
-
-
+### Is python interpreted or compiled language ? 
+Python source is implicitly compiled to a bytecode. This Bytecode is run by a python virtual machine (not VMware virtual Machine). The interactive shell in python is also complier at run time. 
 
 
